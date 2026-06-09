@@ -1,5 +1,3 @@
-# lukeray44.github.io
-portfolio
+Work in progress portfolio
 
-
-BAFTA winning game developer behind Furniture Fu and Seraphim
+If you're here, check out Furniture Fu on steam!
