@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" role="img" aria-labelledby="t d">
+<title id="t">Cosmo Crates</title><desc id="d">A floating space crate with a stylised explosive starburst and small stars.</desc>
+<g stroke="#261a3d" stroke-width="8" stroke-linejoin="round" stroke-linecap="round">
+  <path d="m170 124 94-55 111 57-96 57z" fill="#ffd866"/>
+  <path d="M170 124v112l109 59V183z" fill="#ff7da9"/>
+  <path d="M279 183v112l96-58V126z" fill="#d9c6ff"/>
+  <path d="m170 124 109 59 96-57m-205 46 109 59 96-58m-201 1 0 34 109 58v-34m96-57v34l-96 57" fill="none" stroke-width="5"/>
+  <path d="m279 37 13-28 14 28 30 3-23 20 7 29-27-15-26 15 6-29-22-20z" fill="#ff7da9"/>
+  <path d="m112 79 8-18 9 18 19 2-15 12 5 18-18-10-16 10 4-18-14-12z" fill="#ffd866"/>
+  <path d="m417 226 11-23 12 23 23 3-18 15 5 23-22-12-20 12 4-23-18-15z" fill="#ffd866"/>
+  <path d="M83 265h38m-19-19v38m326-206h29m-14-14v29" fill="none" stroke="#eb578e"/>
+</g>
+</svg>

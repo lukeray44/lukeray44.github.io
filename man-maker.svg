@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" role="img" aria-labelledby="t d">
+<title id="t">Man Maker</title><desc id="d">A playful factory conveyor with simple geometric parts and small figures.</desc>
+<g stroke="#261a3d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M48 260h425" fill="none"/>
+  <path d="M71 216h380v37H71z" fill="#d9c6ff"/>
+  <path d="M93 253v22m330-22v22" fill="none"/>
+  <circle cx="112" cy="235" r="11" fill="#fff7eb"/><circle cx="174" cy="235" r="11" fill="#fff7eb"/><circle cx="236" cy="235" r="11" fill="#fff7eb"/><circle cx="298" cy="235" r="11" fill="#fff7eb"/><circle cx="360" cy="235" r="11" fill="#fff7eb"/><circle cx="422" cy="235" r="11" fill="#fff7eb"/>
+  <path d="M76 132h105v84H76z" fill="#ff7da9"/>
+  <path d="m91 153 74 0m-74 20 74 0m-74 20 74 0" fill="none" stroke-width="5"/>
+  <path d="M181 172h55" fill="none" stroke-dasharray="9 8"/>
+  <path d="M238 136h86v80h-86z" fill="#ffd866"/>
+  <path d="M252 136v-25h59v25" fill="none"/>
+  <path d="M333 172h52" fill="none" stroke-dasharray="9 8"/>
+  <path d="M383 142h67v74h-67z" fill="#c5e7df"/>
+  <path d="M405 142v-25h24v25" fill="none"/>
+  <circle cx="118" cy="86" r="20" fill="#ff7da9"/><path d="M118 106v47m-19 0h38m-31-22-16 18m39-18 16 18" fill="none"/>
+  <circle cx="272" cy="76" r="20" fill="#d9c6ff"/><path d="M272 96v47m-19 0h38m-31-22-16 18m39-18 16 18" fill="none"/>
+  <circle cx="416" cy="83" r="20" fill="#ffd866"/><path d="M416 103v47m-19 0h38m-31-22-16 18m39-18 16 18" fill="none"/>
+  <path d="M49 65h22m-11-11v22m414 7h18m-9-9v18" fill="none" stroke="#eb578e"/>
+</g>
+</svg>

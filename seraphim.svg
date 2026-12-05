@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 350" role="img" aria-labelledby="t d">
+<title id="t">Seraphim</title><desc id="d">A geometric winged figure beneath a celestial halo.</desc>
+<g stroke="#261a3d" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+  <circle cx="262" cy="79" r="38" fill="#ffd866"/>
+  <ellipse cx="262" cy="69" rx="68" ry="21" fill="none" stroke="#eb578e" stroke-width="11" transform="rotate(-13 262 69)"/>
+  <path d="M231 158c-38-38-82-44-130-27 32 17 45 45 54 77-36-3-72 10-105 42 54-4 92 9 117 38 30-28 47-70 64-130z" fill="#fff7eb"/>
+  <path d="M294 158c38-38 82-44 130-27-32 17-45 45-54 77 36-3 72 10 105 42-54-4-92 9-117 38-30-28-47-70-64-130z" fill="#ff7da9"/>
+  <path d="M246 131h33l22 59-39 48-39-48z" fill="#d9c6ff"/>
+  <path d="m231 238 31-10 31 10 15 64h-92z" fill="#ff7da9"/>
+  <path d="m248 239-13 83m49-83 13 83" fill="none"/>
+  <path d="M215 321h-29m134 0h-29" fill="none"/>
+  <path d="m262 246 17 28-17 25-17-25z" fill="#ffd866"/>
+  <path d="M104 84 83 67m20 17 4-27m-4 27 25-6" fill="none" stroke="#eb578e"/>
+  <path d="M418 94 437 77m-19 17-2-27m2 27-24-7" fill="none" stroke="#eb578e"/>
+</g>
+<circle cx="247" cy="166" r="4" fill="#261a3d"/><circle cx="277" cy="166" r="4" fill="#261a3d"/>
+<path d="M250 183q12 9 24 0" fill="none" stroke="#261a3d" stroke-width="4" stroke-linecap="round"/>
+</svg>

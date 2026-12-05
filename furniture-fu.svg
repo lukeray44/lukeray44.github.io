@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 430" role="img" aria-labelledby="t d">
+<title id="t">Furniture Fu</title><desc id="d">A cartoon sofa, side table and lamp, with a sword leaning against the sofa.</desc>
+<g stroke="#261a3d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M70 344h418" fill="none" opacity=".25" stroke-dasharray="12 13"/>
+  <path d="M92 262c0-22 18-40 40-40h282c22 0 40 18 40 40v54H92z" fill="#ff7da9"/>
+  <path d="M75 265c0-23 18-41 41-41h17v111H75zM420 224h17c23 0 41 18 41 41v70h-58z" fill="#eb578e"/>
+  <path d="M111 193c0-23 18-41 41-41h232c23 0 41 18 41 41v85H111z" fill="#fff7eb"/>
+  <path d="M153 155v123m230-123v123" fill="none"/>
+  <path d="M115 316v43m315-43v43" fill="none"/>
+  <path d="M180 281h171" fill="none" stroke="#eb578e" stroke-width="7"/>
+  <path d="M158 360h-32m316 0h-32" fill="none"/>
+  <path d="M65 144 86 98l24 46-23 16z" fill="#ffd866"/>
+  <path d="M85 160v56m-19 0h40" fill="none"/>
+  <path d="M77 98 67 68m20 26 17-30" fill="none" stroke="#eb578e" stroke-width="6"/>
+  <path d="m459 117 18 20-73 120-19-13z" fill="#d9c6ff"/>
+  <path d="m384 244-9 27 28-17" fill="#ffd866"/>
+  <path d="m390 258 15 9" fill="none"/>
+  <path d="M470 63c11-15 31-17 44-5" fill="none" stroke="#eb578e"/>
+  <path d="M470 63c-1-17 11-30 28-31" fill="none" stroke="#eb578e"/>
+  <path d="M482 35 496 21l7 18-12 11z" fill="#ffd866"/>
+  <path d="M49 294h17m-8-8v17" fill="none" stroke="#eb578e"/>
+  <path d="M490 309h20m-10-10v20" fill="none" stroke="#eb578e"/>
+</g>
+<path d="M212 179q20-17 40 0" stroke="#261a3d" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M284 179q20-17 40 0" stroke="#261a3d" stroke-width="5" fill="none" stroke-linecap="round"/>
+<path d="M246 205q18 14 36 0" stroke="#261a3d" stroke-width="5" fill="none" stroke-linecap="round"/>
+</svg>
