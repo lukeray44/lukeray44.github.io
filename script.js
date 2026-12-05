@@ -5,7 +5,7 @@ const games = [
     type: 'PRECISION PLATFORMER',
     description: 'A fast-paced, precision platformer about an angel with a past to outrun. Master tight movement, find your way through impossible spaces, and uncover the darker side of the heavens.',
     tags: ['STEAM', 'PLATFORMER', '2024'],
-    image: 'assets/seraphim.svg',
+    image: 'seraphim.svg',
     imageAlt: 'A winged halo above a sharp, angular celestial landscape',
     background: '#d9c6ff',
     links: [
@@ -19,7 +19,7 @@ const games = [
     type: 'GAME JAM PROJECT',
     description: 'A compact game-jam project made with Harry Rayfield for GMTK Game Jam 2025. A little experiment with a title that is best written in symbols.',
     tags: ['ITCH.IO', 'GMTK JAM 2025', 'WITH HARRY RAYFIELD'],
-    image: 'assets/circle-arrow-square.svg',
+    image: 'circle-arrow-square.svg',
     imageAlt: 'A black circle, arrow and square arranged in a row',
     background: '#ffd7e4',
     links: [
@@ -32,7 +32,7 @@ const games = [
     type: 'AUTOMATION PUZZLE',
     description: 'Build a little factory out of cannons, trampolines and conveyors. Turn simple shapes into men, get them to the exit, and solve each level while spending as little as possible.',
     tags: ['PLAY IN BROWSER', 'PUZZLE', 'UNITY'],
-    image: 'assets/man-maker.svg',
+    image: 'man-maker.svg',
     imageAlt: 'A playful factory machine making a row of little figures',
     background: '#ffd866',
     links: [
@@ -45,7 +45,7 @@ const games = [
     type: 'EXPLOSIVE BLOCK PUSHER',
     description: 'An extra-explosive block pusher, made with Henkray and Adastra for Brackeys Game Jam 2025.2. A small puzzle project with a suitably big boom.',
     tags: ['PLAY IN BROWSER', 'PUZZLE', 'GAME JAM'],
-    image: 'assets/cosmo-crates.svg',
+    image: 'cosmo-crates.svg',
     imageAlt: 'A space crate with a small explosive starburst',
     background: '#c5e7df',
     links: [
